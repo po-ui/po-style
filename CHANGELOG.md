@@ -2,6 +2,40 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+# [22.1.0](https://github.com/po-ui/po-style/compare/v22.0.0...v22.1.0) (2026-11-30)
+
+
+Compatibilidade com @po-ui/style@21.39.0
+
+
+# [22.0.0](https://github.com/po-ui/po-style/compare/v21.38.0...v22.0.0) (2026-11-26)
+
+
+### ⚠ BREAKING CHANGES
+
+* **chart:** removidos os tokens css depreciados de chart e gauge
+
+Foram removidos os tokens do tema default. Utilize os substitutos:
+
+--color-chart-background-color  -> --background-color e --background-color-grid
+--color-chart-axis-stroke       -> --color-grid
+--color-chart-legend-text       -> --color-legend
+--color-chart-axis-label-text   -> --text-color-grid
+--color-gauge-base-color        -> --color-base-gauge
+--color-gauge-description-text-color -> --color-subtitle-gauge
+
+
+### Code Refactoring
+
+* **chart:** remove tokens css depreciados de chart e gauge ([767a75d](https://github.com/po-ui/po-style/commit/767a75dde66957643a9c5af3b033b760ce703868))
+* **themes:** deprecia o tema padrão anterior ([6041ce0](https://github.com/po-ui/po-style/commit/6041ce00d578a96f95018e85bfec2964dff08aca))
+
+
+### Features
+
+* **button:** adiciona kind glow ([ffff1c5](https://github.com/po-ui/po-style/commit/ffff1c502510a6647103caf70821f5ab209337c6))
+* **themes:** adiciona novo tema EVO por padrão ([04af3a0](https://github.com/po-ui/po-style/commit/04af3a00a096966def4c4dc14d148c182898acdf))
+
 ## [21.39.0](https://github.com/po-ui/po-style/compare/v21.38.0...v21.39.0) (2026-11-30)
 
 Compatibilidade com @po-ui/ng-components@21.39.0
@@ -24,12 +58,9 @@ Compatibilidade com @po-ui/ng-components@21.37.0
 
 * **icons:** atualiza AnimaliaIcons para v1.2.0 ([7f603f3](https://github.com/po-ui/po-style/commit/7f603f389e4cd8da5e1ffcb94a00bcc2433a3b96))
 
-
-
 ## [21.35.0](https://github.com/po-ui/po-style/compare/v21.34.1...v21.35.0) (2026-10-27)
 
 Compatibilidade com @po-ui/ng-components@21.35.0
-
 
 ## [21.34.1](https://github.com/po-ui/po-style/compare/v21.34.0...v21.34.1) (2026-10-19)
 
@@ -41,7 +72,6 @@ Compatibilidade com @po-ui/ng-components@21.34.1
 ### Features
 
 * **popup, dropdown:** adiciona suporte a lazy loading ([2856753](https://github.com/po-ui/po-style/commit/2856753e5f81f4ef23e9fe356f81aa62da004ead))
-
 
 # [21.33.0](https://github.com/po-ui/po-style/compare/v21.32.0...v21.33.0) (2026-10-05)
 

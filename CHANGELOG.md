@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [21.32.8](https://github.com/po-ui/po-style/compare/v21.32.7...v21.32.8) (2026-12-07)
+
+Compatibilidade com @po-ui/ng-components@21.32.8
+
+
+
 ## [21.32.7](https://github.com/po-ui/po-style/compare/v21.32.6...v21.32.7) (2026-11-30)
 
 Compatibilidade com @po-ui/ng-components@21.32.7
